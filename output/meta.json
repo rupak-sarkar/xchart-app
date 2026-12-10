@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "version": "7.4",
   "tickers": 153,
   "total_tickers": 153,
   "regime": "CHOPPY",
-  "breadth": 55,
-  "nifty_5d": 0.5,
-  "avg_accuracy": 70.7,
-  "direction_accuracy": 70.7,
-  "avg_profit_factor": 1.79,
-  "avg_pf": 1.79,
-  "bulls": 2,
+  "breadth": 52,
+  "nifty_5d": 0.6,
+  "avg_accuracy": 70.6,
+  "direction_accuracy": 70.6,
+  "avg_profit_factor": 1.73,
+  "avg_pf": 1.73,
+  "bulls": 1,
   "bears": 8,
-  "neutral momentums": 142,
-  "same_day_accuracy": 40.0
+  "neutral momentums": 143,
+  "same_day_accuracy": 44.4
 }
