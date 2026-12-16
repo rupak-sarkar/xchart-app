@@ -10,8 +10,8 @@
   "direction_accuracy": 70.4,
   "avg_profit_factor": 1.85,
   "avg_pf": 1.85,
-  "bulls": 12,
+  "bulls": 13,
   "bears": 7,
-  "neutral momentums": 136,
-  "same_day_accuracy": 36.8
+  "neutral momentums": 135,
+  "same_day_accuracy": 40.0
 }
